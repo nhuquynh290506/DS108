@@ -1,0 +1,3 @@
+https://www.kaggle.com/datasets/tainadpln/lazadas-product-reviews
+
+https://www.kaggle.com/datasets/tainadpln/lazadas-products
